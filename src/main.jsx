@@ -18,7 +18,7 @@ const vehicles = [
 const services = [
   ['01', 'VEHICLE SOURCING', 'Find the right vehicle from a global marketplace.'],
   ['02', 'AUCTION ACCESS', 'Explore opportunities through major vehicle auction platforms.'],
-  ['03', 'VEHICLE LOGISTICS', 'Support for moving vehicles from acquisition to destination.'],
+  ['03', 'VEHICLE LOGISTICS/Delivery', 'Support for moving vehicles from acquisition to destination.'],
   ['04', 'AUTOMOTIVE CONSULTING', 'Guidance throughout the vehicle acquisition process.'],
 ];
 const Label = ({ children }) => <p className="eyebrow">{children}</p>;
