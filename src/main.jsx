@@ -4,6 +4,7 @@ import { ArrowDownRight, ArrowUpRight, Menu, X } from 'lucide-react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import VIDEO from '../Luxury_sedan_showroom_presentation_202608270529.mp4';
+import HOYAT_LOGO from '../hoyat logo.png';
 import './style.css';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -26,7 +27,7 @@ const Button = ({ children, href, dark = false }) => <a className={`button ${dar
 function Navigation() {
  const [open, setOpen] = useState(false); const [scrolled, setScrolled] = useState(false);
  useEffect(()=>{const f=()=>setScrolled(scrollY>32); addEventListener('scroll',f); return()=>removeEventListener('scroll',f)},[]);
- return <><header className={`nav ${scrolled?'nav--solid':''}`}><a href="#top" className="wordmark">HOYAT<span>GLOBAL SERVICE</span></a><nav>{nav.map(n=><a key={n} href={`#${n.toLowerCase()}`}>{n}</a>)}</nav><button className="menu" aria-label="Open menu" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></header><div className={`mobile-nav ${open?'open':''}`}>{nav.map(n=><a onClick={()=>setOpen(false)} key={n} href={`#${n.toLowerCase()}`}>{n}</a>)}</div></>;
+ return <><header className={`nav ${scrolled?'nav--solid':''}`}><a href="#top" className="nav-logo" aria-label="Hoyat Global Service home"><img src={HOYAT_LOGO} alt="Hoyat Auto Delivery Pathway"/></a><nav>{nav.map(n=><a key={n} href={`#${n.toLowerCase()}`}>{n}</a>)}</nav><button className="menu" aria-label="Open menu" onClick={()=>setOpen(!open)}>{open?<X/>:<Menu/>}</button></header><div className={`mobile-nav ${open?'open':''}`}>{nav.map(n=><a onClick={()=>setOpen(false)} key={n} href={`#${n.toLowerCase()}`}>{n}</a>)}</div></>;
 }
 function LoadingScreen(){const [done,setDone]=useState(false); const [pct,setPct]=useState(0); useEffect(()=>{let n=0; const t=setInterval(()=>{n+=Math.ceil((100-n)/9);setPct(Math.min(n,100));if(n>=100){clearInterval(t);setTimeout(()=>setDone(true),320)}},90);return()=>clearInterval(t)},[]); return !done&&<div className="loader"><div><div className="loader-logo">HOYAT <span>GLOBAL SERVICE</span></div><p>AN AUTOMOTIVE EXPERIENCE</p></div><div className="load-meter"><span style={{width:`${pct}%`}}/><b>{String(pct).padStart(2,'0')}%</b></div></div>}
 function Video({className='', muted=true}) { return <video className={className} autoPlay muted={muted} loop playsInline preload="metadata" src={VIDEO}/> }
