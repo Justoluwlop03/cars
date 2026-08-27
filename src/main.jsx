@@ -3,10 +3,10 @@ import { createRoot } from 'react-dom/client';
 import { ArrowDownRight, ArrowUpRight, Menu, X } from 'lucide-react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import VIDEO from '../Luxury_sedan_showroom_presentation_202608270529.mp4';
 import './style.css';
 
 gsap.registerPlugin(ScrollTrigger);
-const VIDEO = '/Luxury_sedan_showroom_presentation_202608270529.mp4';
 const nav = ['Experience', 'Vehicles', 'Services', 'Auctions', 'About'];
 const vehicles = [
   ['ROLLS-ROYCE', 'Cullinan', '2024', '4,800 mi'],
