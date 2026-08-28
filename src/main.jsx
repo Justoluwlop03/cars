@@ -10,7 +10,7 @@ import IAA_LOGO from '../iaa logo.webp';
 import './style.css';
 
 gsap.registerPlugin(ScrollTrigger);
-const nav = ['Experience', 'Vehicles', 'Services', 'Auctions', 'About'];
+const nav = ['Experience', 'Vehicles', 'Services', 'Auctions Center', 'About'];
 const vehicles = [
   ['BMW', 'M3 Competition', '2024', '4,800 mi'],
   ['RANGE ROVER', 'Autobiography', '2025', '1,240 mi'],
